@@ -1,1 +1,2 @@
 hello devops 
+git commands for day 3 of devops 
